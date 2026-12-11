@@ -1,80 +1,74 @@
-/* overridden by src/lib/themes/guiHelpers.js */
+$ui-primary-default: var(--ui-primary-default);
+$ui-secondary-default: var(--ui-secondary-default);
+$ui-tertiary-default: var(--ui-tertiary-default);
 
-$ui-primary: var(--ui-primary);
-$ui-secondary: var(--ui-secondary);
-$ui-tertiary: var(--ui-tertiary);
+$ui-modal-overlay-default: var(--ui-modal-overlay-default);
+$ui-modal-background-default: var(--ui-modal-background-default);
+$ui-modal-foreground-default: var(--ui-modal-foreground-default);
+$ui-modal-header-background-default: #7c4d2b;
+$ui-modal-header-foreground-default: var(--ui-modal-header-foreground-default);
 
-$ui-modal-overlay: var(--ui-modal-overlay);
-$ui-modal-background: var(--ui-modal-background);
-$ui-modal-foreground: var(--ui-modal-foreground);
-$ui-modal-header-background: var(--ui-modal-header-background);
-$ui-modal-header-foreground: var(--ui-modal-header-foreground);
+$ui-white-default: var(--ui-white-default);
+$ui-white-dim-default: var(--ui-white-dim-default);
+$ui-white-transparent-default: var(--ui-white-transparent-default);
+$ui-transparent-default: var(--ui-transparent-default);
 
-$ui-white: var(--ui-white);
-$ui-white-dim: var(--ui-white-dim);
-$ui-white-transparent: var(--ui-white-transparent);
-$ui-transparent: var(--ui-transparent);
+$ui-black-transparent-default: var(--ui-black-transparent-default);
 
-$ui-black-transparent: var(--ui-black-transparent);
+$text-primary-default: var(--text-primary-default);
+$text-primary-transparent-default: var(--ui-text-primary-transparent-default);
 
-$text-primary: var(--text-primary);
-$text-primary-transparent: var(--ui-text-primary-transparent);
+$motion-primary-default: #7c4d2b;
+$motion-tertiary-default: #5e381d;
 
-$motion-primary: var(--motion-primary);
-$motion-tertiary: var(--motion-tertiary);
+$looks-secondary-default: #7c4d2b;
+$looks-transparent-default: rgba(124, 77, 43, 0.35);
+$looks-light-transparent-default: rgba(124, 77, 43, 0.15);
+$looks-secondary-dark-default: #5e381d;
 
-$looks-secondary: var(--looks-secondary);
-$looks-transparent: var(--looks-transparent);
-$looks-light-transparent: var(--looks-light-transparent);
-$looks-secondary-dark: var(--looks-secondary-dark);
+$red-primary-default: #7c4d2b;
+$red-tertiary-default: #5e381d;
 
-$red-primary: var(--red-primary);
-$red-tertiary: var(--red-tertiary);
+$sound-primary-default: var(--sound-primary-default);
+$sound-tertiary-default: var(--sound-tertiary-default);
 
-$sound-primary: var(--sound-primary);
-$sound-tertiary: var(--sound-tertiary);
+$control-primary-default: var(--control-primary-default);
 
-$control-primary: var(--control-primary);
+$data-primary-default: var(--data-primary-default);
 
-$data-primary: var(--data-primary);
+$pen-primary-default: var(--pen-primary-default);
+$pen-transparent-default: var(--pen-transparent-default);
+$pen-tertiary-default: var(--pen-tertiary-default);
 
-$pen-primary: var(--pen-primary);
-$pen-transparent: var(--pen-transparent);
-$pen-tertiary: var(--pen-tertiary);
+$error-primary-default: var(--error-primary-default);
+$error-light-default: var(--error-light-default);
+$error-transparent-default: var(--error-transparent-default);
 
-$error-primary: var(--error-primary);
-$error-light: var(--error-light);
-$error-transparent: var(--error-transparent);
+$extensions-primary-default: var(--extensions-primary-default);
+$extensions-tertiary-default: var(--extensions-tertiary-default);
+$extensions-transparent-default: var(--extensions-transparent-default);
+$extensions-light-default: var(--extensions-light-default);
 
-$extensions-primary: var(--extensions-primary);
-$extensions-tertiary: var(--extensions-tertiary);
-$extensions-transparent: var(--extensions-transparent);
-$extensions-light: var(--extensions-light);
+$drop-highlight-default: #9c663d;
 
-$drop-highlight: var(--drop-highlight);
+$menu-bar-background-default: #7c4d2b;
+$menu-bar-foreground-default: #ffffff;
 
-$menu-bar-background: var(--menu-bar-background);
-$menu-bar-background-image: var(--menu-bar-background-image);
-$menu-bar-foreground: var(--menu-bar-foreground);
+$assets-background-default: var(--assets-background-default);
 
-$assets-background: var(--assets-background);
+$input-background-default: var(--input-background-default);
 
-$input-background: var(--input-background);
+$popover-background-default: var(--popover-background-default);
 
-$fullscreen-background: var(--fullscreen-background);
-$fullscreen-accent: var(--fullscreen-accent);
+$shadow-default: var(--shadow-default);
 
-$popover-background: var(--popover-background);
+$badge-background-default: var(--badge-background-default);
+$badge-border-default: var(--badge-border-default);
 
-$shadow: var(--shadow);
+$fullscreen-background-default: var(--fullscreen-background-default);
+$fullscreen-accent-default: #7c4d2b;
 
-$badge-background: var(--badge-background);
-$badge-border: var(--badge-border);
+$page-background-default: var(--page-background-default);
+$page-foreground-default: var(--page-foreground-default);
 
-$page-background: var(--page-background);
-$page-foreground: var(--page-foreground);
-
-$project-title-inactive: var(--project-title-inactive);
-$project-title-hover: var(--project-title-hover);
-
-$link-color: var(--link-color);
+$link-color-default: #7c4d2b;
